@@ -52,7 +52,7 @@
   },
   "projects": {
     "lemon-k8s-cluster": "A K3S homelab cluster on a mini PC and a GPU workstation",
-    "misskey": "A microblogging social network instance I run myself",
+    "misskey": "A microblogging social network instance I ran myself until 2026",
     "kepco-powerplanner-ha-addon": "An add-on that brings KEPCO PowerPlanner electricity usage into Home Assistant",
     "hass-kakao-map-changer": "An integration that swaps the Home Assistant map for Kakao Map",
     "lemon-tts": "A Home Assistant integration that speaks Japanese from any input language",
