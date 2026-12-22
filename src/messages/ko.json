@@ -52,7 +52,7 @@
   },
   "projects": {
     "lemon-k8s-cluster": "미니PC와 GPU 워크스테이션으로 구성한 K3S 홈랩 클러스터",
-    "misskey": "직접 운영하는 마이크로블로깅 SNS 인스턴스",
+    "misskey": "2026년까지 직접 운영했던 마이크로블로깅 SNS 인스턴스",
     "kepco-powerplanner-ha-addon": "한전 파워플래너의 전기 사용량을 Home Assistant로 가져오는 애드온",
     "hass-kakao-map-changer": "Home Assistant 지도를 카카오맵으로 바꿔 주는 통합",
     "lemon-tts": "어떤 언어로 입력해도 일본어로 말해 주는 Home Assistant 통합",
